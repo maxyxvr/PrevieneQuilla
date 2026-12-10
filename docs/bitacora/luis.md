@@ -1112,12 +1112,14 @@ No se editó `docs/pitch.md`, porque es de Steven. Correcciones sugeridas, con l
 
 ## 2026-12-10 · Pitch narrativo
 
-- **Qué:** `docs/Previene-Quilla-pitch.pptx`, 5 diapositivas para presentar:
+- **Qué:** `docs/Previene-Quilla-pitch.pptx`, 7 diapositivas, una idea por diapositiva para que el público no lea todo antes de tiempo:
   1. el equipo;
-  2. la historia del vendaval: dos fotos, casi 2 semanas sin luz y «en Barranquilla no pueden caer unas gotas…», con una pregunta al público;
-  3. los datos: un incendio no estructural cada 13 horas y arroyos de menos de 90 minutos;
-  4. la solución para el funcionario y para la ciudadanía, con capturas;
-  5. el cierre con la misión y el lema.
+  2. la historia del vendaval, con dos fotos y casi 2 semanas sin luz;
+  3. «en Barranquilla no pueden caer unas gotas…», con una pregunta al público;
+  4. un incendio no estructural cada 13 horas;
+  5. arroyos de menos de 90 minutos;
+  6. la solución para el funcionario y para la ciudadanía, con capturas;
+  7. el cierre con la misión y el lema.
 
   Cada diapositiva lleva el guion en las notas. La presentación técnica (`Previene-Quilla-evaluacion.pptx`) se mantiene como respaldo para las preguntas del jurado.
 - **Cifras:** las de 13 horas y 90 minutos las aportó el equipo.
