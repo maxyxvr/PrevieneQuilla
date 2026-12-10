@@ -1110,6 +1110,20 @@ No se editó `docs/pitch.md`, porque es de Steven. Correcciones sugeridas, con l
 
 - `Login.tsx` usaba todavía el PNG viejo (`previene-quilla.png`); ahora muestra el logo vectorial nuevo (`previene-quilla.svg` o `-dark.svg` según el tema), igual que la cabecera. Aviso a Maxy: toca `Login.tsx` y `.login-logo` en `styles.css`.
 
+## 2026-12-10 · Pitch narrativo
+
+- **Qué:** `docs/Previene-Quilla-pitch.pptx`, 7 diapositivas para presentar:
+  1. el equipo;
+  2. la historia del vendaval, con dos fotos y casi 2 semanas sin luz;
+  3. «en Barranquilla no pueden caer unas gotas…», con una pregunta al público;
+  4. un incendio no estructural cada 13 horas;
+  5. arroyos de menos de 90 minutos;
+  6. la solución para el funcionario y para la ciudadanía, con capturas;
+  7. el cierre con la misión y el lema.
+
+  Cada diapositiva lleva el guion en las notas. La presentación técnica (`Previene-Quilla-evaluacion.pptx`) se mantiene como respaldo para las preguntas del jurado.
+- **Cifras:** las de 13 horas y 90 minutos las aportó el equipo.
+
 ## 2026-12-10 · Logo de la Alcaldía de Barranquilla
 
 - **Qué:** sello «Prototipo para el reto de la Alcaldía de Barranquilla» con el escudo, en la pantalla de acceso y al pie de la consulta ciudadana. Lleva versión azul para el tema claro y blanca para el oscuro (`public/marca/alcaldia-barranquilla*.png`, fondo transparente, 25 y 42 kB).
